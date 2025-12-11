@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARTEK NATIONAL – Electricity & Telecom Solutions</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f7f7f7;
+            color: #222;
+            overflow-x: hidden;
+        }
+
+        /* COLORS */
+        :root {
+            --yellow: #FFD400;
+            --blue: #003B73;
+            --light-blue: #e8f3ff;
+            --dark: #101010;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideIn {
+            0% { opacity: 0; transform: translateX(-40px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* HEADER */
+        header {
+            background: var(--blue);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            animation: slideIn 1s ease;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--yellow);
+            transition: 0.3s;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--yellow), var(--blue));
+            padding: 120px 40px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1.3s ease;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 6px;
+            background: white;
+            color: var(--blue);
+            text-decoration: none;
+            font-weight: 600;
+            margin: 10px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--yellow);
+            color: var(--blue);
+            transform: translateY(-3px);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 60px 40px;
+            animation: fadeIn 1s ease;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: var(--blue);
+        }
+
+        section p.subtitle {
+            text-align: center;
+            color: #444;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        /* PRODUCT GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            animation: pop 0.7s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--yellow);
+            margin-top: 10px;
+        }
+
+        /* FEATURES */
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+            width: 250px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            animation: fadeIn 1.3s ease;
+        }
+
+        /* CONTACT FORM */
+        form {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            padding: 12px 30px;
+            background: var(--blue);
+            color: white;
+            border: none;
+            margin-top: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: var(--yellow);
+            color: var(--blue);
+            transition: 0.3s;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--blue);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+            animation: slideIn 1s ease;
+        }
+
+        /* CREDIT LINE */
+        .credit {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin: 5px 0 50px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ARTEK NATIONAL</h1>
+    <nav>
+        <a href="#electricity">Electricity</a>
+        <a href="#telecom">Telecom</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Powering Innovation. Connecting the Future.</h2>
+    <p>Premium Electricity & Telecom Solutions Delivered with Precision.</p>
+    <a href="#electricity" class="btn">Explore Electricity</a>
+    <a href="#telecom" class="btn">Explore Telecom</a>
+</div>
+
+<section id="electricity">
+    <h2>Electricity Solutions</h2>
+    <p class="subtitle">Premium and durable electrical products designed for modern environments.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Copper Cables</h3>
+            <p>High-purity copper. 10mm–70mm.</p>
+            <div class="price">$25–$180 / roll</div>
+        </div>
+        <div class="card">
+            <h3>Circuit Breakers</h3>
+            <p>Reliable MCB & RCBO protection.</p>
+            <div class="price">$15–$60 each</div>
+        </div>
+        <div class="card">
+            <h3>LED Flood Lights</h3>
+            <p>50W–200W energy-efficient lighting.</p>
+            <div class="price">$30–$120 each</div>
+        </div>
+        <div class="card">
+            <h3>Distribution Boards</h3>
+            <p>Modern and durable board systems.</p>
+            <div class="price">$40–$150 each</div>
+        </div>
+        <div class="card">
+            <h3>PVC Conduits</h3>
+            <p>Strong and flexible cable conduits.</p>
+            <div class="price">$5–$25 per set</div>
+        </div>
+    </div>
+</section>
+
+<section id="telecom">
+    <h2>Telecom Solutions</h2>
+    <p class="subtitle">Advanced communication products for fast and stable connectivity.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Fiber Optic Cables</h3>
+            <p>High-speed long-distance transmission.</p>
+            <div class="price">$60–$220 per reel</div>
+        </div>
+        <div class="card">
+            <h3>Network Switches</h3>
+            <p>8–24 port managed switch options.</p>
+            <div class="price">$40–$180 each</div>
+        </div>
+        <div class="card">
+            <h3>Wi-Fi Routers</h3>
+            <p>Excellent coverage & speed.</p>
+            <div class="price">$35–$150 each</div>
+        </div>
+        <div class="card">
+            <h3>Patch Panels</h3>
+            <p>Structured network cable management.</p>
+            <div class="price">$25–$75 each</div>
+        </div>
+        <div class="card">
+            <h3>OTDR & Tools</h3>
+            <p>Reliable fiber testing instruments.</p>
+            <div class="price">$200–$900 each</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose ARTEK NATIONAL?</h2>
+    <p class="subtitle">Trusted by professionals for quality and performance.</p>
+
+    <div class="features">
+        <div class="feature-item">✓ Quality-Assured Products</div>
+        <div class="feature-item">✓ Competitive Pricing</div>
+        <div class="feature-item">✓ Fast Delivery</div>
+        <div class="feature-item">✓ Professional Expertise</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p class="subtitle">Send us a message — we respond quickly.</p>
+
+    <!-- EMAIL CONTACT FORM -->
+    <form action="mailto:yourname@example.com" method="POST" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email" required>
+        <textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 ARTEK NATIONAL — Electricity & Telecom Solutions. All Rights Reserved.
+</footer>
+<div class="credit">Made by Hasan Khan</div>
+
+</body>
+</html>
